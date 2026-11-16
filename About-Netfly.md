@@ -1,0 +1,1 @@
+Netfly is the family player for movies, series, live TV with a TV guide, and music. It runs on Fire TV, Android TV and Google TV smart TVs, Android TV boxes, Android phones and tablets, Mac and Windows.
